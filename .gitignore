@@ -1,0 +1,10 @@
+# 运行生成的数据文件，不上传
+*.txt
+
+# 记忆存档，绝不上传
+M0_完整记忆存档.md
+
+# 私密考试文件，绝不上传
+local_test_1.py
+local_test_2.py
+local_test2.py
