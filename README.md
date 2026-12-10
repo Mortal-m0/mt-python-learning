@@ -13,6 +13,7 @@ This repository documents my daily progress in learning Python, from the very ba
 - `test21.py` - `test40.py`: Exception handling, functions, positional/keyword arguments, and logic building. *(异常处理、基础函数、位置/关键字参数与逻辑构建)*
 - `test41.py` - `test42.py`: Advanced functions: `lambda` expressions and custom sorting. *(函数进阶：lambda 匿名函数与复杂排序)*
 - `quiz1.py` - `quiz4.py`: Practical logic tests based on real-world scenarios. *(基于真实场景的实用逻辑小测)*
+- `todo.py`: **My First CLI Project!** A terminal-based To-Do List application with interactive menu, error handling, and loop control. *(我的第一个交互式命令行小项目：带菜单交互、异常防御和循环控制的待办事项管理器)*
 
 ## 📈 Current Progress (当前进度)
 Currently mastering advanced function applications (like `lambda` expressions). Next up: Dictionaries and Object-Oriented Programming (OOP).
