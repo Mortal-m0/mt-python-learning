@@ -6,18 +6,18 @@
 - Believer in "Slow is fast" (日拱一卒，慢就是快).
 
 ## 📂 Repository Contents (仓库内容)
-This repository documents my daily progress in learning Python, from the very basics to advanced functions.
+This repository documents my daily progress in learning Python, from the very basics to advanced applications.
 *(本仓库记录了我每天学习Python的进度，从最基础语法到进阶应用。)*
 
 - `test1.py` - `test20.py`: Basic syntax, loops, and file reading/writing. *(基础语法、循环与文件读写)*
 - `test21.py` - `test40.py`: Exception handling, functions, positional/keyword arguments, and logic building. *(异常处理、基础函数、位置/关键字参数与逻辑构建)*
-- `test41.py` - `test42.py`: Advanced functions: `lambda` expressions and custom sorting. *(函数进阶：lambda 匿名函数与复杂排序)*
+- `test41.py` - `test44.py`: Advanced functions: `lambda` expressions, custom sorting, and List Comprehensions. *(函数进阶：lambda 匿名函数、自定义排序以及列表推导式)*
 - `quiz1.py` - `quiz4.py`: Practical logic tests based on real-world scenarios. *(基于真实场景的实用逻辑小测)*
-- `todo.py`: **My First CLI Project!** A terminal-based To-Do List application with interactive menu, error handling, and loop control. *(我的第一个交互式命令行小项目：带菜单交互、异常防御和循环控制的待办事项管理器)*
+- `todo.py`: **My First CLI Project!** A terminal-based To-Do List application with interactive menu, CRUD operations (Add/Delete), error handling, and loop control. *(我的第一个交互式命令行小项目：带菜单交互、增删操作、异常防御和循环控制的待办事项管理器)*
 
 ## 📈 Current Progress (当前进度)
-Currently mastering advanced function applications (like `lambda` expressions). Next up: Dictionaries and Object-Oriented Programming (OOP).
-*(目前正在攻克函数进阶应用（如 lambda 表达式）。下一步：字典与面向对象编程。)*
+Currently mastering Dictionaries and List Comprehensions. Next up: File I/O and Object-Oriented Programming (OOP).
+*(目前正在攻克字典与列表推导式。下一步：文件读写与面向对象编程。)*
 
 ---
 *Keep coding, keep growing. (日拱一卒，不断成长。)*
