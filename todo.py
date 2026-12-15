@@ -1,5 +1,20 @@
 todo_list = []
 
+try:
+    with open("todo.txt", "r", encoding="utf-8") as f:
+        for line in f.readlines():
+            clean_line = line.strip()
+            if clean_line:
+                todo_list.append(clean_line)
+
+except FileNotFoundError:
+    pass
+
+def save_todos():
+    with open("todo.txt", "w", encoding="utf-8") as f:
+        for item in todo_list:
+            f.write(item + "\n")
+
 while True:
     print("\n--- 您的待办事项 ---")
     print("1. 查看待办")
@@ -19,13 +34,18 @@ while True:
 
     elif choice == "2":
         new_task = input("请输入新的待办事项：").strip()
+        if not new_task:
+            print("❌ 内容不能为空！")
+            continue
         todo_list.append(new_task)
+        save_todos()
         print(f"✅ 已添加：{new_task}")
 
     elif choice == "3":
         del_task = input("请输入要删除的待办事项：").strip()
         if del_task in todo_list:
             todo_list.remove(del_task)
+            save_todos()
             print(f"❎ 已删除：{del_task}")
         else:
             print("抱歉，待办列表里没有这一条！")
